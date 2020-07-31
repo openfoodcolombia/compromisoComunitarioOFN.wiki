@@ -151,7 +151,54 @@ Para las decisiones que conciernen a más de un Afiliado de Open Food Network, o
 * Si de la discusión surge un consenso o un consentimiento y nadie se opone, la decisión se toma a través del "consentimiento perezoso". Esto significa que asumiremos un acuerdo en ausencia de cualquier objeción.
 * Si no se puede llegar a un consentimiento, se puede convocar una votación. En ese caso, cada Afiliado tiene una sola voz, y una decisión requiere ⅔ de apoyo para ser adoptada. 
 [NB. Las voces de otros Miembros se considerarán caso por caso, p.ej. dependiendo del problema]
+***
+## 13. Resolución de conflictos.
 
+Cualquier tensión puede procesarse a través de una publicación en el foro de la comunidad y/o una discusión durante un hangout comunitario global. Cada miembro de la comunidad es responsable de plantear el punto y describir la tensión que sienten. Alineados con nuestros valores, se espera que formulen /su tensión de una manera no violenta y sin prejuicios, y propongan una solución constructiva que alivie la tensión.
 
+Para el caso específico en el que el estado de Afiliado de un miembro es cuestionado, los otros miembros de la comunidad tienen derecho a plantear el problema durante una reunión comunitaria global y designar un facilitador para abrir una discusión con el miembro. El rol del facilitador es primero hacer preguntas genuinas para permitir que la comunidad entienda su situación, y luego permitir un entendimiento mutuo entre el miembro y el resto de la comunidad. Si el problema persiste y la comunidad expresa que este miembro no está respetando el compromiso actual, el facilitador invita al miembro dado a cambiar el tipo de membresía (por ejemplo, a Partidario) si así lo desean. Si la respuesta es sí, se publica un hilo en Discourse para explicar la situación y la decisión del miembro de abandonar su rol de Afiliado. Si la respuesta es no, se aplica el proceso de resolución de conflictos.
+***
+## 14. Revisión de este documento.
 
+Este comrpomiso está abierto para revisión y sugerencias hasta que esté abierto públicamente para las firmas. Después de eso, puede revisarse a pedido abriendo un hilo en el foro de la comunidad. Al menos 3 Afiliados deben aceptar que existe una necesidad fundamental de revisar el documento antes de que se pueda pasar cualquier modificación. En caso de que se proponga una modificación, todos los firmantes serán notificados e invitados a participar en la discusión. Después de tomar la decisión (ver proceso de toma de decisiones), todos los firmantes serán notificados sobre la modificación y tendrán 15 días para retirar su firma si lo desean. Por defecto, las firmas permanecen en el documento y se considera que los firmantes están de acuerdo con el nuevo documento. Es responsabilidad del firmante mantener sus datos de contacto actualizados.
+***
+## 15. Signatarios / personas y organizaciones que apoyan la promesa
 
+Para firmar, responda al hilo del foro, incluyendo:
+
+* A nombre de quién está firmando, p.ej. usted mismo como individuo o como representante autorizado de una organización. Consulte más arriba (Elemento 10) si ejecuta varias entidades que cooperan localmente con los productos de Open Food Network.
+* El tipo de membresía como se muestra abajo
+* El "compromiso" acordado para ese tipo de miembro
+* Explicación en pocas palabras sobe qué parte de los recursos comunes de Open Food Network planea usar y cómo planea contribuir a los Comunes.
+* Dirección de correo electrónico oficial de contacto
+* Controles de "ping" de otros usuarios del foro que son parte de esta organización signataria
+
+¡NO olvide dejar un detalle de contacto para cualquier comunicación posterior!
+
+a) Afiliados - Instancias / Capítulos Regionales Open Food Network
+
+Me comprometo a cuidar el Commons e implementarlo como facilitador para apoyar el surgimiento de una variedad de centros de alimentos que reconectan a productores y consumidores a nivel local.
+
+Oficial (aceptado por la comunidad)
+___
+___
+___
+Provisional (en proceso para unirse a la comunidad)
+___
+___
+___
+
+b) Asociados
+
+Empresas que ejecutan una versión de marca blanca de la plataforma
+
+A medida que uso / utilizamos Open Food Network Commons para hacer prosperar mi / nuestro propio negocio, me comprometo a devolver a la comunidad de Open Food Network y contribuir a los Comunes, ya sea con tiempo o dinero, de manera transparente.
+___
+___
+c) Proveedores de servicios basados ​​en la red de alimentos abiertos
+
+Empresas que venden software u otros servicios de soporte basados ​​en Open Food Network, que son diferentes de la organización que ejecuta la instancia local de Open Food Network
+
+A medida que uso / utilizamos Open Food Network Commons para hacer prosperar mi propio negocio, me comprometo a devolver a la comunidad de Open Food Network y contribuir a los Comunes, ya sea con tiempo o dinero, de manera transparente.
+___
+___
