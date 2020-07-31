@@ -26,6 +26,7 @@ Version 2.0 - 1 Agosto 2019
 > Al convertirse en ASOCIADOS de Open Food Network, las partes reconocen el valor del Commons que obtienen de forma gratuita y se comprometen a contribuir para ayudar a construir y fortalecer el Commons. Vea la Sección 8 para los requisitos mínimos, y la Sección 9 para áreas sugeridas para una contribución adicional. El compromiso con las contribuciones debe incluirse en su respuesta al firmar este Compromiso. Los asociados y sus contribuciones al Commons serán reconocidos en el sitio web global.
 >
 > De manera similar a los Asociados, los PROVEEDORES DE SERVICIOS pueden firmar el compromiso y deben incluir cómo contribuirán al Commons. Estos compromisos también serán reconocidos en el sitio web global, apoyando a los proveedores de servicios para construir su reputación en el ecosistema de Open Food Network.
+> ![](https://lh4.googleusercontent.com/3fPUk1WApX4af3z5AjGoFR0e-w5gmX2F-ZaZuVi0HwppZhCq2B_EKHdSNOaYxv_ql0gGduDfeM_8IH6nqTKALBfidUS8FHzul_xCJSXYvn5C0EvkS7v3pk5nRRJqhxKaO6cjoLzA)
 
 **4. Propósito de este documento**
 >* El propósito de este documento es formalizar el compromiso mutuo de las personas y entidades que trabajan juntas en Open Food Network. En nuestra cultura de código abierto y red distribuida, cada entidad está comprometida con todas las demás entidades de la red, y la mejor manera que hemos encontrado para formalizar abiertamente este compromiso mutuo es la promesa actual. Todas las personas y entidades que firman este documento tienen derechos, pero también responsabilidades hacia todos los demás signatarios.
@@ -141,5 +142,4 @@ Version 2.0 - 1 Agosto 2019
 
 
 
-![](https://lh4.googleusercontent.com/3fPUk1WApX4af3z5AjGoFR0e-w5gmX2F-ZaZuVi0HwppZhCq2B_EKHdSNOaYxv_ql0gGduDfeM_8IH6nqTKALBfidUS8FHzul_xCJSXYvn5C0EvkS7v3pk5nRRJqhxKaO6cjoLzA)
 
