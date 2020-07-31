@@ -1,0 +1,1 @@
+Versión original en inglés [https://community.openfoodnetwork.org/t/community-pledge-v2-january-2020/1847](https://community.openfoodnetwork.org/t/community-pledge-v2-january-2020/1847)
