@@ -7,7 +7,7 @@ Open Food Network (OFN) es una red global de personas y organizaciones que traba
 
 ***
 
-**2. ¿Qué es la Open Food Network?**
+## 2. ¿Qué es la Open Food Network?
 
 Open Food Network Commons actualmente consta de tres tipos de productos:
 * El software Open Food Network. El código es de código abierto, publicado bajo licencia AGPL3 y accesible [aquí](https://github.com/openfoodfoundation/openfoodnetwork/), por lo que cualquiera puede usarlo y construir su propio proyecto en él, sin ser parte de la comunidad de Open Food Network ni haber firmado este compromiso.
@@ -18,13 +18,13 @@ NB: Nuestro logotipo y marca no son productos y no se comparten bajo esas licenc
 
 Cualquier producto creado por un afiliado de Open Food Network bajo el banner de Open Food Network se publicará bajo una licencia consistente con lo anterior. En el caso de una liquidación de un Afiliado local, toda la propiedad intelectual relacionada con Open Food Network que haya sido creada por ese Afiliado se transferirá a otro Afiliado de Open Food Network, o a la Open Food Foundation (Australia).
 ***
-**3. Miembros**
+##3. Miembros
 
 Open Community Network Community es el "cuerpo" informal que reúne a miembros de tres tipos:
 
-* Afiliados: organizaciones que son socios reconocidos de Open Food Network y representantes regionales, p.ej. implementar y mantener una instancia reconocida y de marca de la plataforma Open Food Network en su región. Proporcionan Open Food Network como un Commons para las comunidades, productores de alimentos y empresas de alimentos dentro de su región definida y cumplen con los criterios descritos en la sección 7.
-* Asociados: aquellos que recurren y contribuyen al Commons, p.ej. ejecutando una instancia con etiqueta blanca de Open Food Network.
-* Proveedores de servicios: aquellos que recurren y contribuyen al Commons para proporcionar servicios como agencia web / desarrollador / profesional independiente / consultor de marketing / o que venden servicios basados en Open Food Network a clientes.
+* **Afiliados**: organizaciones que son socios reconocidos de Open Food Network y representantes regionales, p.ej. implementar y mantener una instancia reconocida y de marca de la plataforma Open Food Network en su región. Proporcionan Open Food Network como un Commons para las comunidades, productores de alimentos y empresas de alimentos dentro de su región definida y cumplen con los criterios descritos en la sección 7.
+* **Asociados**: aquellos que recurren y contribuyen al Commons, p.ej. ejecutando una instancia con etiqueta blanca de Open Food Network.
+* **Proveedores de servicios**: aquellos que recurren y contribuyen al Commons para proporcionar servicios como agencia web / desarrollador / profesional independiente / consultor de marketing / o que venden servicios basados en Open Food Network a clientes.
 
 Para ser un AFILIADO RECONOCIDO, lo cual permite usar la marca y reclamar su organización como un "miembro afiliado de la Open Food Network", uno debe ser una entidad legal (puede estar en proceso de creación), debe haber firmado el presente compromiso y debe haber seguido el proceso de integración descrito en la sección 7.
 
@@ -33,13 +33,13 @@ Al convertirse en ASOCIADOS de Open Food Network, las partes reconocen el valor 
 De manera similar a los Asociados, los PROVEEDORES DE SERVICIOS pueden firmar el compromiso y deben incluir cómo contribuirán al Commons. Estos compromisos también serán reconocidos en el sitio web global, apoyando a los proveedores de servicios para construir su reputación en el ecosistema de Open Food Network.
 ![](https://lh4.googleusercontent.com/3fPUk1WApX4af3z5AjGoFR0e-w5gmX2F-ZaZuVi0HwppZhCq2B_EKHdSNOaYxv_ql0gGduDfeM_8IH6nqTKALBfidUS8FHzul_xCJSXYvn5C0EvkS7v3pk5nRRJqhxKaO6cjoLzA)
 ***
-**4. Propósito de este documento**
+## 4. Propósito de este documento
 
 * El propósito de este documento es formalizar el compromiso mutuo de las personas y entidades que trabajan juntas en Open Food Network. En nuestra cultura de código abierto y red distribuida, cada entidad está comprometida con todas las demás entidades de la red, y la mejor manera que hemos encontrado para formalizar abiertamente este compromiso mutuo es la promesa actual. Todas las personas y entidades que firman este documento tienen derechos, pero también responsabilidades hacia todos los demás signatarios.
 
 NB. No tenemos forma de hacer cumplir las contribuciones al Commons. Este Compromiso proporciona un formato para la rendición de cuentas y la transparencia donde las personas que usan el Commons, pero quieren claramente ser parte de su fortalecimiento y difusión. Cualquiera puede usar el código y los recursos que desarrollamos, pero para ser reconocido como miembro de la comunidad, esperamos que se registre como Afiliado, Asociado o Proveedor de Servicios y se comprometa públicamente con las contribuciones que hará.
 ***
-**5. Responsabilidades de los miembros.**
+## 5. Responsabilidades de los miembros.
 
 Al firmar esta promesa, los firmantes acuerdan que ellos:
 
@@ -57,7 +57,7 @@ Los afiliados tienen responsabilidades adicionales para:
 
 Los Asociados y los Proveedores de Servicios tienen responsabilidades adicionales para contribuir como retorno de valor al Commons, según el Artículo 9.
 ***
-**6. Ventajas de los miembros.**
+## 6. Ventajas de los miembros.
 
 Todos los miembros de la comunidad pueden participar en las discusiones y el aprendizaje de la comunidad de Open Food Network, y señalar su asociación / asociación en su sitio web y materiales de marketing.
 
@@ -69,7 +69,7 @@ Además, los Afiliados (únicamente) pueden:
 * Votar para priorizar el uso de recursos de desarrollo comunes para las tuberías técnicas
 * Referir la reputación, experiencia, aprendizaje y apoyo de la comunidad internacional de Open Food Network cuando solicite subvenciones locales y filantrópicas u otros fondos.
 ***
-**7. Directrices de marca para afiliados.**
+## 7. Directrices de marca para afiliados.
 
 Los afiliados están autorizados a utilizar la marca y los derivados de Open Food Network, bajo las siguientes condiciones:
 
@@ -78,7 +78,7 @@ Los afiliados están autorizados a utilizar la marca y los derivados de Open Foo
 * Alentamos activamente a los Afiliados locales a limitar el uso de la marca Open Food Network o derivado solo al producto de software.
 * Para mantener un mínimo de alineación entre todas las marcas de Open Food Network, los afiliados locales DEBEN usar el ícono de la marca global de la canasta en el diseño de su marca local. Reconocemos que puede haber un período de transición para los Afiliados con marca propia existentes.
 ***
-**8. Condiciones de licencia para Asociados.**
+## 8. Condiciones de licencia para Asociados.
 
 Se espera que los asociados que brindan un servicio Open Food Network de marca blanca (que utilizan un producto de código abierto Open Food Network para comercializar un producto de marca propia) garanticen una atribución pública razonable de su uso de Open Food Network Commons. Cuando se brindan servicios basados ​​en nuestro código o recursos, los Asociados y Proveedores de Servicios DEBEN comunicar claramente su uso de los recursos comunes de Open Food Network donde los usuarios lo verán. Esto significa:
 
@@ -87,7 +87,7 @@ Se espera que los asociados que brindan un servicio Open Food Network de marca b
 * AMBOS elementos deben mostrarse en la página de inicio, o (si hay una razón fuerte para no hacerlo) a un clic de la página de inicio ...
 * Cuando el servicio que se proporciona es un producto de software, DEBEN cumplirse los términos de la licencia; en la mayoría de los casos, esto significará que también debe proporcionarse un enlace al código fuente del Asociado o Proveedores de Servicios.
 ***
-**9. Contribución activa de afiliados, asociados y proveedores de servicios.**
+## 9. Contribución activa de afiliados, asociados y proveedores de servicios.
 
 Los Afiliados, Asociados y Proveedores de Servicios de Open Food Network están utilizando el Commons desarrollados por la comunidad, y se les anima a contribuir al Commons a cambio. Su elección de cómo contribuir al Commons debe articularse en su firma del Compromiso. Las actividades sugeridas pueden incluir:
 
@@ -114,7 +114,7 @@ Los Afiliados, Asociados y Proveedores de Servicios de Open Food Network están 
 
 NOTA: En algunos casos, los Asociados y los Proveedores de servicios pueden obtener específicamente servicios de desarrollo de los equipos de desarrollo de Open Food Network. El pago de los servicios se trata en acuerdos de servicio específicos y más allá de la contribución básica a la que se hace referencia aquí.
 ***
-**10. Unirse a la comunidad de Open Food Network.**
+## 10. Unirse a la comunidad de Open Food Network.
 
 Si desea ser el socio / representante formalmente reconocido de la Open Food Network en su región, debe unirse como Afiliado.
 
@@ -133,14 +133,14 @@ Si desea implementar una instancia de "demostración" y / o aún no tiene una en
 
 Un Asociado o Proveedor de Servicios que utiliza la plataforma Open Food Network para operar su actividad se le alienta a participar en la Comunidad, inicialmente firmando este compromiso y publicando un mensaje en [community.openfoodnetwork.org](https://community.openfoodnetwork.org/t/who-are-we-i-want-to-know-the-people-behind-the-names/225) para presentar su organización, valores y misión, con la intención uso de Open Food Network Commons y un resumen de cómo pretenden contribuir a los Commons que usan (a través de algunas o todas las actividades descritas en la Parte 6).
 ***
-**11. Abandonando la comunidad de Open Food Network.**
+## 11. Abandonando la comunidad de Open Food Network.
 
 Hay varias formas en que un Afiliado, Asociado o Proveedor de Servicios puede abandonar la Comunidad de Open Food Network:
 
 * La entidad decide seguir otro camino y no quiere seguir co-construyendo el proyecto dentro de la comunidad. En ese caso, el miembro debe declarar esto públicamente en el foro de la comunidad y explicar los motivos de esta decisión. Luego serán eliminados de la página de firma.
 * Un Afiliado, Asociado o Proveedor de Servicios no respeta su compromiso o responsabilidades hacia la comunidad. Eso puede suceder si actúan de una manera que no está alineada con los valores de Open Food Network, se vuelve inactivo, viola las condiciones de la licencia o no cumple con los compromisos. [Ver la sección de Resolución de conflictos a continuación]. Si una entidad deja de ser un miembro Afiliado o Asociado, en la práctica esto significa eliminar la referencia en el sitio web global de información de Open Food Network ([openfoodnetwork.org](openfoodnetwork.org)) y pedirle al antiguo socio que elimine la marca compartida de su instancia de Open Food Network.
 ***
-**12. Toma de decisiones.**
+## 12. Toma de decisiones.
 Las decisiones en la comunidad siguen la regla de subsidiariedad: cada Afiliado, Asociado y Proveedor de Servicios tiene su propio proceso de toma de decisiones para las decisiones que conciernen solo a su perímetro.
 
 Para las decisiones que conciernen a más de un Afiliado de Open Food Network, o la comunidad en general, el proceso dado debe aplicarse:
