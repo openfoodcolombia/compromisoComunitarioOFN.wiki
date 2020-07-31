@@ -18,7 +18,7 @@ NB: Nuestro logotipo y marca no son productos y no se comparten bajo esas licenc
 
 Cualquier producto creado por un afiliado de Open Food Network bajo el banner de Open Food Network se publicará bajo una licencia consistente con lo anterior. En el caso de una liquidación de un Afiliado local, toda la propiedad intelectual relacionada con Open Food Network que haya sido creada por ese Afiliado se transferirá a otro Afiliado de Open Food Network, o a la Open Food Foundation (Australia).
 ***
-##3. Miembros
+## 3. Miembros
 
 Open Community Network Community es el "cuerpo" informal que reúne a miembros de tres tipos:
 
